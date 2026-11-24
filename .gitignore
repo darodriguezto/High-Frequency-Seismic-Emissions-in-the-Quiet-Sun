@@ -25,3 +25,13 @@ data/2018_08_25/AIA/
 
 # Videos 
 test/videos/
+
+# Generated AIA data cubes
+results/2018_08_25/AIA171_mm/*.npy
+results/2018_08_25/AIA171_mm/*.npz
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
