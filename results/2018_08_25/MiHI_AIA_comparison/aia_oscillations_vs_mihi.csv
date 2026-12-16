@@ -1,0 +1,7 @@
+data,series,P [s],P_LS [s],FAP,amplitude,unit,v_amp [km/s],tau/P
+AIA 171,S0 (mm_wowavg),274 ± 5,276,0.0049,670.61 ± 253.64,km (apparent),—,3.5
+AIA 171,H3 extended (mm_wowavg),48 ± 0,48,nan,3660.88 ± 0.00,km (apparent),—,35.19
+AIA 171,FOV light curve (orig),711 ± 17,710,2.2e-14,1.76 ± 0.37,DN/s,—,undamped
+AIA 304,S0 (mm_wowavg),529 ± 0,48,nan,398.48 ± 0.00,km (apparent),—,1.93
+AIA 304,H3 extended (mm_wowavg),48 ± 0,48,nan,734.15 ± 0.00,km (apparent),—,34.85
+AIA 304,FOV light curve (orig),1046 ± 28,750,1.8e-08,0.24 ± 0.03,DN/s,—,undamped

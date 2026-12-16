@@ -1,0 +1,6 @@
+slit,fibril,selection,t_start [min],t_end [min],duration [s],P_LS [s],FAP,P_fit [s],cycles,D [km],V = 2πD/P [km/s],tau/P (damped fit),FWHM [km],contrast ΔI/I
+H1,1,oscillatory,5.54,9.27,224,112,1e-27,200 ± 4,1.1,107 ± 3,3.4,undamped,484,-0.508
+H2,1,longest,-4.2,0.86,303,152,4.1e-26,205 ± 8,1.5,174 ± 13,5.3,undamped,589,-0.585
+H3,1,longest,-2.26,5.0,436,123,8.2e-113,122 ± 1,3.6,98 ± 4,5.0,undamped,369,-0.394
+H4,1,oscillatory,-1.99,5.97,478,140,1.1e-44,142 ± 1,3.4,125 ± 7,5.5,0.23,424,-0.411
+H5,1,longest,-1.1,11.83,776,388,2.2e-34,533 ± 9,1.5,108 ± 5,1.3,undamped,389,-0.452
