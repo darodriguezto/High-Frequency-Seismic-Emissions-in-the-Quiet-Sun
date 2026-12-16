@@ -1,0 +1,94 @@
+{
+  "description": "AIA time-distance diagrams for oscillation tracking (2018-08-25)",
+  "array_layout": "td[nt, ns]; key = aia{band}_{window}min_{slit}_{kind}; _t = time [s] relative to t_center; _s = position along slit [arcsec] from slit start",
+  "kinds": {
+    "orig": "exposure-normalised intensity [DN/s]",
+    "wow": "bilateral WoW of orig (arb. units)",
+    "mm": "motion-magnified orig [DN/s-like]",
+    "wow_mm": "bilateral WoW of mm (arb. units)"
+  },
+  "t_center": "2018-08-25T09:12:00.000",
+  "cadence_s": 12.0,
+  "bands": [
+    171,
+    304
+  ],
+  "windows_min": [
+    20,
+    12,
+    8
+  ],
+  "mm_k": 5,
+  "mm_width_frames": {
+    "20": 20,
+    "12": 12,
+    "8": 8
+  },
+  "mm_effective_gain": {
+    "20min_P4frames": 3.37,
+    "20min_P6frames": 4.7,
+    "20min_P8frames": 5.02,
+    "20min_P12frames": 5.15,
+    "20min_P20frames": 4.98,
+    "20min_P30frames": 3.94,
+    "12min_P4frames": 3.36,
+    "12min_P6frames": 4.67,
+    "12min_P8frames": 4.97,
+    "12min_P12frames": 4.96,
+    "12min_P20frames": 3.58,
+    "12min_P30frames": 2.2,
+    "8min_P4frames": 3.34,
+    "8min_P6frames": 4.66,
+    "8min_P8frames": 4.8,
+    "8min_P12frames": 3.85,
+    "8min_P20frames": 2.17
+  },
+  "pixel_scale_arcsec": 0.5995,
+  "slit_width_px": 3,
+  "jitter_corrected": true,
+  "slits": {
+    "S0": {
+      "family": "S cross-cut (perpendicular to fibril)",
+      "start_arcsec": [
+        28.0,
+        32.0
+      ],
+      "end_arcsec": [
+        8.0,
+        52.0
+      ],
+      "length_arcsec": 28.28,
+      "red_line_s_arcsec": 8.49,
+      "red_line_meaning": "fibril axis"
+    },
+    "C3": {
+      "family": "C along-structure cut (parallel to fibril)",
+      "start_arcsec": [
+        29.52,
+        50.49
+      ],
+      "end_arcsec": [
+        9.51,
+        30.48
+      ],
+      "length_arcsec": 28.3,
+      "red_line_s_arcsec": 9.91,
+      "red_line_meaning": "footpoint (projected)"
+    }
+  },
+  "fibril_axis_arcsec": [
+    [
+      25,
+      41
+    ],
+    [
+      15,
+      31
+    ]
+  ],
+  "fibril_halfwidth_arcsec": 1.5,
+  "footpoint_arcsec": [
+    25,
+    41
+  ]
+}

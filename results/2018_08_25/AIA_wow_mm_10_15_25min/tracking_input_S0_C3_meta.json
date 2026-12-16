@@ -1,0 +1,97 @@
+{
+  "description": "AIA time-distance diagrams for oscillation tracking (2018-08-25)",
+  "array_layout": "td[nt, ns]; key = aia{band}_{window}min_{slit}_{kind}; _t = time [s] relative to t_center; _s = position along slit [arcsec] from slit start",
+  "kinds": {
+    "orig": "exposure-normalised intensity [DN/s]",
+    "wow": "bilateral WoW of orig (arb. units)",
+    "mm": "motion-magnified orig [DN/s-like]",
+    "wow_mm": "bilateral WoW of mm (arb. units)"
+  },
+  "t_center": "2018-08-25T09:12:00.000",
+  "cadence_s": 12.0,
+  "bands": [
+    171,
+    304
+  ],
+  "windows_min": [
+    25,
+    15,
+    10
+  ],
+  "mm_k": 5,
+  "mm_width_frames": {
+    "25": 12,
+    "15": 12,
+    "10": 12
+  },
+  "mm_effective_gain": {
+    "25min_P4frames": 3.39,
+    "25min_P6frames": 4.7,
+    "25min_P8frames": 5.02,
+    "25min_P10frames": 5.09,
+    "25min_P12frames": 5.07,
+    "25min_P20frames": 3.68,
+    "25min_P30frames": 2.14,
+    "15min_P4frames": 3.4,
+    "15min_P6frames": 4.67,
+    "15min_P8frames": 5.0,
+    "15min_P10frames": 5.06,
+    "15min_P12frames": 5.09,
+    "15min_P20frames": 3.65,
+    "15min_P30frames": 2.19,
+    "10min_P4frames": 3.42,
+    "10min_P6frames": 4.68,
+    "10min_P8frames": 4.99,
+    "10min_P10frames": 5.02,
+    "10min_P12frames": 4.98,
+    "10min_P20frames": 3.49
+  },
+  "pixel_scale_arcsec": 0.5995,
+  "slit_width_px": 3,
+  "jitter_corrected": true,
+  "slits": {
+    "S0": {
+      "family": "S cross-cut (perpendicular to fibril)",
+      "start_arcsec": [
+        28.0,
+        32.0
+      ],
+      "end_arcsec": [
+        8.0,
+        52.0
+      ],
+      "length_arcsec": 28.28,
+      "red_line_s_arcsec": 8.49,
+      "red_line_meaning": "fibril axis"
+    },
+    "C3": {
+      "family": "C along-structure cut (parallel to fibril)",
+      "start_arcsec": [
+        29.52,
+        50.49
+      ],
+      "end_arcsec": [
+        9.51,
+        30.48
+      ],
+      "length_arcsec": 28.3,
+      "red_line_s_arcsec": 9.91,
+      "red_line_meaning": "footpoint (projected)"
+    }
+  },
+  "fibril_axis_arcsec": [
+    [
+      25,
+      41
+    ],
+    [
+      15,
+      31
+    ]
+  ],
+  "fibril_halfwidth_arcsec": 1.5,
+  "footpoint_arcsec": [
+    25,
+    41
+  ]
+}
