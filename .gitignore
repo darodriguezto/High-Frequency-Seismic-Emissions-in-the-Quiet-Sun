@@ -1,6 +1,27 @@
-# Sensitive files
+# Credenciales (nunca subir)
 credentials.json
 token.pickle
+
+# Datos FITS, en cualquier carpeta
+*.fits
+*.fit
+*.fts
+*.fits.gz
+*.fits.fz
+# Duplicados de descarga de wget (p. ej. archivo.fits.1)
+*.fits.[0-9]*
+
+# Otros productos pesados o auxiliares de los cubos
+data/**/*.mp4
+data/2018_08_25/cubes/**/*.txt
+
+# Cubos de mas de 50 MB, regenerables (no se suben)
+results/2018_08_25/AIA_wow_mm_10_15_25min/cubes_aia171_25min_k5_w12.npz
+results/2018_08_25/AIA_wow_mm_10_15_25min/cubes_aia304_25min_k5_w12.npz
+test/output_lct_fullfield/lct_fullfield_f0000-1189_fwhm9000km.npz
+
+# Videos de prueba
+test/videos/*
 
 # Python
 __pycache__/
@@ -10,28 +31,18 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-# Editor temporary files
+# Archivos temporales del editor
 *~
 *.swp
+*.swo
+.#*
+\#*#
+.vscode/
+.idea/
 
-# OS files
+# Sistema operativo
 .DS_Store
 Thumbs.db
 
-# Large local data products
-data/2018_08_25/cubes/
-data/2024_07_03/dopplergrams/
-data/2018_08_25/AIA/
-
-# Videos 
-test/videos/
-
-# Generated AIA data cubes
-results/2018_08_25/AIA171_mm/*.npy
-results/2018_08_25/AIA171_mm/*.npz
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# Python cache
-__pycache__/
+# Conservar la estructura de carpetas
+!.gitkeep
