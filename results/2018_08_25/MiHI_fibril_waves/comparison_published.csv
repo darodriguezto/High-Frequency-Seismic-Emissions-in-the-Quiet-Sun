@@ -1,0 +1,6 @@
+source,P [s],A [km],v [km/s],width [km],c_ph [km/s]
+"THIS WORK, thread A (1.3 s)",127 ± 2,37-91,2.1-4.5 (peak 6-14),195-313,-52 (-90 to -34)
+"THIS WORK, thread B (1.3 s)",137 ± 2,74-99,3.2-4.7 (peak 7-10),264-282,not measurable
+"Chae+2024, filaments (FIL 1-4)",120-130,"~145-200 (from V, P)",7-10,160-210,~60
+"Chae+2024, fan fibrils (group II)",320-380,-,24-27,130-160,~40
+"Petrova+2025, MiHI, active region",15,42,17.6,-,< 110 (assumed 50-300)
