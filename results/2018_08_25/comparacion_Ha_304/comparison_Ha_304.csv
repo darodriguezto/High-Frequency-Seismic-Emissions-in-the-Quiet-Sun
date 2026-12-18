@@ -1,0 +1,7 @@
+channel,slit,ridge,interval [UT],P [s],A at P_Ha [km],v [km/s],global FAP (red noise),p at P_Ha,verdict,MM amp. / gain [km]
+H-alpha (MiHI),A6 (best),dark,09:13:27-09:17:35,128 ± 10,71 ± 5,3.5 ± 0.3,0.013,0.001,oscillation,-
+AIA 304,S_Ha,dark,09:08:54-09:24:30,(155 ± 8),< 340,< 17,0.877,0.208 / 0.953,not significant,33
+AIA 304,S_B1,dark,09:07:54-09:24:30,(236 ± 5),not constrained,not constrained,0.102,0.283 / 0.636,not significant,not trackable
+AIA 304,S_B2,dark,09:07:54-09:24:30,(371 ± 20),< 570,< 28,0.076,0.670 / 0.994,not significant,41
+AIA 304,S_B3,dark,09:08:06-09:24:30,(385 ± 24),< 288,< 14,0.485,0.111 / 0.639,not significant,13
+AIA 304,S_B4,dark,09:07:54-09:24:30,(300 ± 17),< 680,< 34,0.525,0.666 / 0.586,not significant,not trackable
