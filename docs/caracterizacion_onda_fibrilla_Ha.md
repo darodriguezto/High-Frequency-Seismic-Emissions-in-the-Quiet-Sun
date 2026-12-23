@@ -115,7 +115,7 @@ B sísmico se compara con |B| de la extrapolación potencial (HMI de 09:12 TAI) 
 
 - **Periodo común** (ajuste conjunto de los 8 slits): **130.3 ± 2.1 s**. Entre 127 y 160 s según el grado de la deriva.
 - **Significancia:** los 8 slits superan el 95 % frente a ruido rojo al periodo medido; **5 de 8** lo superan también con la FAP global. Los slits no son independientes entre sí.
-- **La amplitud crece al alejarse del footpoint** (de ~40–60 km a ~90 km).
+- **La amplitud parece crecer al alejarse del footpoint** (de ~40–60 km a ~90 km), pero no es firme: en A7–A8 el ajuste gaussiano está sesgado (sección 3.7). Con el mínimo de intensidad, A5–A8 quedan en 58–71 km.
 - **Sin amortiguamiento medible:** P/τ entre −0.26 y 0.16 (95 %).
 - Las velocidades instantáneas alcanzan máximos de 6–14 km/s.
 
@@ -130,7 +130,7 @@ Además de la onda, toda la fibrilla se desplaza lentamente de lado:
 - **No es instrumental:** sin restar el movimiento de la imagen, la deriva neta casi no cambia (241–336 km), y la tendencia de ese movimiento es solo de 9–20 km.
 - **Es 1.5–4.8 veces la excursión pico a pico de la onda (2A).** Cómo se quite domina la amplitud medida.
 - **Comprobación independiente del modelo** (sección 3.0c): el eje de equilibrio empírico de A6 (puntos medios entre máximos y mínimos consecutivos) difiere del polinomio en 15 km RMS con grado 2, frente a una amplitud de 71 km.
-- **Pendiente de revisar:** la deriva parece bajar **por escalones**, con un salto de ~100 km hacia t ≈ 490–500 s (sobre todo en A7 y A8). Un polinomio no sigue bien un escalón, y eso podría explicar por qué P cambia con el grado y el escalón de los retardos entre A3 y A4.
+- **El aparente escalón de ~100 km hacia t ≈ 490–500 s** (sobre todo en A7 y A8) no es un escalón de la deriva ni un salto a otro hilo: es el semiciclo descendente de la onda, exagerado en A7–A8 por el ajuste gaussiano. Ver la sección 3.7.
 
 Su origen físico no está demostrado. Hay dos hipótesis: (a) arrastre de la estructura por el movimiento del footpoint, o (b) una onda de periodo largo (≳ 6–8 min) de la que la ventana solo ve una fracción. Las pruebas propuestas están en `docs/notas_deriva_y_energia_hilo_A.md`, sección 4.
 
@@ -145,7 +145,7 @@ Su origen físico no está demostrado. Hay dos hipótesis: (a) arrastre de la es
 
 - El intervalo de la lentitud no incluye 0, así que la onda **propaga**.
 - **Robustez:** con deriva de grado 1 o 3, recortando la ventana 20 fotogramas por cada lado o quitando un slit cada vez, c_ph queda entre **36 y 63 km/s**, siempre con el mismo signo. Sin restar el movimiento de la imagen, 55 km/s.
-- **El retardo no crece de forma uniforme:** buena parte está en un escalón de −17 s entre A3 y A4. Por eso el intervalo es ancho.
+- **El retardo no crece de forma uniforme:** buena parte está en un escalón de −17 s entre A3 y A4. Por eso el intervalo es ancho. Ese escalón es en parte un artefacto del seguimiento gaussiano: con el mínimo de intensidad baja a −11 s y c_ph sale 56 km/s (sección 3.7).
 - Que viaje hacia el footpoint sugiere una fuente remota o una reflexión, no una excitación en este footpoint.
 - **Tubo delgado:** λ = c_ph·P ≈ 6.6 Mm, y R/λ ≈ 0.02. La aproximación se cumple.
 
@@ -176,6 +176,33 @@ Su origen físico no está demostrado. Hay dos hipótesis: (a) arrastre de la es
 - **B sísmico = 8.5 G** (68 %: 5.5–13; 95 %: 3.8–19), frente a **2.8–5.8 G** del campo potencial a 1–3 Mm. Coinciden en orden de magnitud; con densidades cerca del límite bajo coinciden del todo.
 - El ángulo entre el hilo y el campo potencial proyectado es de ~21°.
 - **Cautelas:** B hereda el rango de densidad supuesto; c_ph podría incluir un flujo a lo largo del hilo; Chae et al. (2024) señalan que estos hilos **no siguen el campo potencial**; HMI diluye los elementos magnéticos pequeños.
+
+### 3.7 Revisión del aparente salto de t ≈ 490–500 s (sección 4.1)
+
+En las notas de trabajo (sección 11.2) quedó pendiente un salto brusco de ~100 km hacia t ≈ 490–500 s, muy visible en A7 y A8. Podía ser un salto del seguimiento a un hilo vecino, un escalón de la deriva o un movimiento real.
+
+**Cómo se revisó** (2026-12-23):
+1. Se marcaron todos los mínimos locales de intensidad del tiempo-distancia de cada slit entre 430 y 570 s, para ver si hay dos estructuras entre las que el seguimiento pudiera saltar.
+2. Se siguió el hilo de otra manera: el **mínimo de intensidad** más cercano al del fotograma anterior (perfil suavizado 1 fotograma y 24 km, posición subpíxel con una parábola, paso máximo de 60 km). No supone ninguna forma de perfil. A esa serie se le resta el mismo movimiento de la imagen y se ajusta con las mismas funciones que la serie gaussiana.
+
+**Resultado:**
+- **No hay salto a otro hilo.** En los 8 slits hay un solo mínimo oscuro marcado, que se desplaza de forma continua.
+- **El descenso es real y es la onda.** Entre ~470 y ~515 s el hilo baja ~150–200 km en ~20–30 s (~6–8 km/s): es el semiciclo descendente de la onda sumado a la deriva. Ocurre antes en los slits lejanos (A7–A8, ~470–490 s) que en los cercanos al footpoint (A1–A3, ~495–515 s), como corresponde a una onda que viaja hacia el footpoint.
+- **No es un escalón de la deriva.** Con el mínimo, el residuo del ajuste en 480–520 s es como en el resto de la serie: el polinomio de grado 2 basta.
+- **En A7 y A8 el ajuste gaussiano lo exagera.** Desde ~490 s el perfil se ensancha (FWHM de hasta 570–590 km) y se vuelve asimétrico, porque el hilo se mezcla con una zona oscura vecina. El centro gaussiano queda 30–55 km por debajo del mínimo, y A7 además pierde 11 fotogramas (481.5–496.1 s) por los criterios de calidad.
+
+| | Centro gaussiano | Mínimo de intensidad |
+|---|---|---|
+| A en A7 / A8 | 88 / 91 km | 71 / 68 km |
+| A en A5 / A6 | 69 / 71 km | 58 / 60 km |
+| A en A1–A4 | 37–60 km | 41–58 km |
+| P conjunto | 130.3 s | 124.4 s |
+| Retardo A3 → A4 | −17 s | −11 s |
+| c_ph | 51 km/s | 56 km/s |
+| Slits con FAP frente a ruido rojo < 0.05 | 5 de 8 | 5 de 8 |
+| Deriva neta | −238 a −340 km | −230 a −323 km |
+
+**Conclusiones.** La onda, su periodo, su propagación hacia el footpoint y la deriva no dependen de cómo se defina la posición. La amplitud sí, en un ~15 %: en A6 baja de 71 a 60 km con el mínimo. «La amplitud crece hacia fuera» deja de ser firme, y el escalón de retardos entre A3 y A4 es en parte un artefacto. El resto del notebook sigue usando el centro gaussiano: esta revisión es una comprobación, no sustituye esas cifras.
 
 ## 4. Comparación con lo publicado (sección 8)
 
@@ -209,17 +236,18 @@ Es una inferencia, no una prueba: Chae et al. no dan las coordenadas de sus slit
 1. **Pocos ciclos.** Solo ~1.9 ciclos en la ventana. Basta para detectar la onda frente a ruido rojo, pero no para medir el amortiguamiento ni seguir la evolución de la energía.
 2. **Ventana elegida a mano** (fotogramas 260–450), sin un criterio objetivo documentado.
 3. **Cadencia e inicio tomados del artículo**, porque el cubo no tiene tiempos. Si fueran otros, P, v, c_ph y E cambiarían según la tabla de la sección 1.
-4. **Modelo de la deriva.** P varía entre 127 y 160 s según el grado del polinomio, y la deriva podría tener un escalón que el polinomio no sigue. Su origen físico (arrastre u onda larga) decide si aporta flujo de energía.
-5. **Propagación con intervalo ancho** (33–88 km/s), concentrada en un escalón entre A3 y A4. Una corriente a lo largo del hilo se sumaría a c_ph.
-6. **Densidades y factor de llenado supuestos.** Dominan la incertidumbre de la energía y de B sísmico. También las pérdidas radiativas de referencia están tomadas de citas secundarias.
-7. **Doppler provisional.** La polarización elíptica podría deberse a estructuras superpuestas en la línea de visión.
-8. **Dirección de propagación por aclarar:** la nuestra va hacia el footpoint, y en el artículo el grupo I parece ir hacia fuera de la concentración positiva.
-9. **Coalineación MiHI–AIA** con un error de ~1″, y giro de la ROI aplicado como −23.05° (`MiHI_AIA_comparison.ipynb` usa el signo contrario).
+4. **Modelo de la deriva.** P varía entre 127 y 160 s según el grado del polinomio. El aparente escalón de t ≈ 490–500 s resultó no serlo (sección 3.7), así que el polinomio de grado 2 basta. Su origen físico (arrastre u onda larga) decide si aporta flujo de energía.
+5. **Definición de la posición.** El centro gaussiano y el mínimo de intensidad difieren 15–30 km RMS. La amplitud cambia ~15 % según cuál se use (A6: 71 o 60 km), y en A7–A8 el gaussiano está sesgado cuando el hilo se mezcla con una zona oscura vecina.
+6. **Propagación con intervalo ancho** (33–88 km/s), en parte por un escalón de retardos entre A3 y A4 que el seguimiento gaussiano exagera. Una corriente a lo largo del hilo se sumaría a c_ph.
+7. **Densidades y factor de llenado supuestos.** Dominan la incertidumbre de la energía y de B sísmico. También las pérdidas radiativas de referencia están tomadas de citas secundarias.
+8. **Doppler provisional.** La polarización elíptica podría deberse a estructuras superpuestas en la línea de visión.
+9. **Dirección de propagación por aclarar:** la nuestra va hacia el footpoint, y en el artículo el grupo I parece ir hacia fuera de la concentración positiva.
+10. **Coalineación MiHI–AIA** con un error de ~1″, y giro de la ROI aplicado como −23.05° (`MiHI_AIA_comparison.ipynb` usa el signo contrario).
 
 ## 6. Pasos pendientes (sección 11.5)
 
-1. Revisar el salto de t ≈ 490–500 s en los diagramas tiempo-distancia: ¿salto del seguimiento a un hilo vecino o movimiento real?
-2. Decidir el modelo de la deriva (grado 2 o uno que admita un escalón) y comprobar su efecto en P, A y la energía.
+1. ~~Revisar el salto de t ≈ 490–500 s.~~ Hecho (sección 3.7): no es un salto real, y no hace falta un modelo de deriva con escalón.
+2. Decidir qué definición de la posición usar para la amplitud y la energía (centro gaussiano o mínimo de intensidad), o dar la diferencia como error sistemático.
 3. Definir una ventana de análisis objetiva.
 4. Discriminar el origen de la deriva: seguir el footpoint en el continuo de MiHI y alargar el seguimiento de A6 a toda la serie (`notas_deriva_y_energia_hilo_A.md`, sección 4).
 5. Comparar la energía con el límite superior de AIA 304 (A ≳ 370 km, v ≳ 18 km/s; ver `comparacion_Ha_304.ipynb`).
@@ -233,11 +261,13 @@ En `results/2018_08_25/MiHI_fibril_waves/`:
 - `best_slit.npz`: slit de referencia (A6) y su ventana; lo lee `comparacion_Ha_304.ipynb`.
 - `slit_coordinates_for_AIA.csv`: slits en coordenadas helioproyectivas, con la ventana temporal.
 - `energy_flux.csv`, `seismology.csv`, `robustness.csv`, `cadence_sensitivity.csv`, `comparison_published.csv`.
+- `jump_review_A.csv`: centro gaussiano frente a mínimo de intensidad, por slit (sección 4.1 del notebook).
 - Figuras:
   - `fig1_axes_and_slits.png`: ejes y slits.
   - `fig2_time_distance_{A,B,C}.png`: diagramas tiempo-distancia.
   - `fig3_fits_{A,B,C}.png`: ajustes y periodogramas.
   - `fig3b_drift_A.png`: deriva del hilo A.
+  - `fig3d_jump_review_A.png`: revisión del aparente salto de t ≈ 490–500 s.
   - `fig4_wavelet.png`: wavelet.
   - `fig5_doppler_width.png`: Doppler y anchura.
   - `fig6_propagation.png`: retardos y velocidad de fase.
