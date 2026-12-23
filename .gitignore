@@ -18,6 +18,8 @@ data/2018_08_25/cubes/**/*.txt
 # Cubos de mas de 50 MB, regenerables (no se suben)
 results/2018_08_25/AIA_wow_mm_10_15_25min/cubes_aia171_25min_k5_w12.npz
 results/2018_08_25/AIA_wow_mm_10_15_25min/cubes_aia304_25min_k5_w12.npz
+# Cubo MM k = 10 (12 MB), se regenera en segundos desde el anterior (comparacion_Ha_304, sección 7.1)
+results/2018_08_25/comparacion_Ha_304/cube_aia304_25min_mm_wowavg_k10_w12.npz
 test/output_lct_fullfield/lct_fullfield_f0000-1189_fwhm9000km.npz
 
 # Videos de prueba
