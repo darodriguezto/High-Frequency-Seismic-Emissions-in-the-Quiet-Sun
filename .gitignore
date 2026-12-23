@@ -51,3 +51,11 @@ Thumbs.db
 
 # Conservar la estructura de carpetas
 !.gitkeep
+
+# Notas de análisis en docs/ (descomentar para ignorarlas; las ya versionadas
+# requieren además `git rm --cached <archivo>` para dejar de seguirse)
+# docs/caracterizacion_onda_fibrilla_Ha.md
+# docs/estado_y_perspectivas_2026-12-23.md
+# docs/notas_304_sin_promedio_temporal.md
+# docs/notas_deriva_y_energia_hilo_A.md
+# docs/notas_MM_k10_y_criterios_significancia.md
